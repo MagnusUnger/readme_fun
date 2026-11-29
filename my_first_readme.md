@@ -40,7 +40,7 @@ To Do List :
 ---
 This is how you link a webpage : [git documentation](https://git-scm.com/docs/git) 
 
-This is how you link a file from the repo : [gitignore](my_first_readme.md)
+This is how you link a file from the repo : [gitignore](.gitignore)
 
 ---
 Inline content `Inlinecontent`\
